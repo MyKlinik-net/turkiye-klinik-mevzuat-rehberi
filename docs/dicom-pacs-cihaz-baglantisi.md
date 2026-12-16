@@ -8,6 +8,8 @@ Ultrason, RVG, fosfor plak tarayıcı, panoramik röntgen ve CBCT (3D tomografi)
    - Görüntülerin klinik bilgisayarı veya yerel köprü yazılımı üzerinden şifreli biçimde doğrudan doğru hasta dosyasına bağlanması.
    - Web tarayıcı ve mobilden pencereleme/yakınlaştırma/ölçüm yapılabilmesi.
 
-Ayrıntılı teknik rehber ve desteklenen cihaz iş akışı için:
+Ayrıntılı teknik rehber, cihaz bazında DICOM / klasör aktarımı uyumluluk listesi ve desteklenen iş akışı için:
+- [Uyumlu Cihazlar Kataloğu — Ultrason, Panoramik, CBCT ve 3B Tarayıcılar](https://myklinik.net/uyumlu-cihazlar)
 - [PACS ve DICOM Görüntü Arşivleme Rehberi](https://myklinik.net/rehber/pacs-ve-dicom-goruntu-arsivleme)
+- [Ultrason ve Röntgen Görüntüsü Hasta Dosyasına Nasıl Aktarılır?](https://myklinik.net/rehber/ultrason-goruntusunu-hasta-dosyasina-aktarma)
 - [MyKlinik Görüntüleme ve Cihaz Köprüsü](https://myklinik.net/goruntuleme)

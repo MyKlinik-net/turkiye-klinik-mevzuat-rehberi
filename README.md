@@ -20,13 +20,15 @@ Bu depo [MyKlinik](https://myklinik.net) ekibi tarafından hekim ve klinik yöne
 
 - [Muayenehane & Klinik Mevzuat Kontrol Listesi](docs/mevzuat-kontrol-listesi.md) — Açılış, ruhsat, VERBİS/KVKK ve Sağlık Bakanlığı veri gönderimi adımları.
 - [Hekimler İçin e-SMM KDV ve Stopaj Özeti](docs/e-smm-kdv-stopaj-ozeti.md) — Sağlık hizmetinde `%10` KDV ve `%20` gelir vergisi stopajı hesaplama mantığı + [Canlı e-SMM Hesaplayıcı](https://myklinik.net/rehber/serbest-meslek-makbuzu-hesaplama).
-- [Klinik Cihazları İçin DICOM Bağlantı Rehberi](docs/dicom-pacs-cihaz-baglantisi.md) — Ultrason, RVG, panoramik ve CBCT cihazlarında C-STORE ve Worklist kurulumu + [Görüntüleme Akışı](https://myklinik.net/goruntuleme).
+- [Klinik Cihazları İçin DICOM Bağlantı Rehberi](docs/dicom-pacs-cihaz-baglantisi.md) — Ultrason, RVG, panoramik ve CBCT cihazlarında C-STORE ve Worklist kurulumu + [Görüntüleme Akışı](https://myklinik.net/goruntuleme) · [Uyumlu Cihazlar Listesi (220+ model)](https://myklinik.net/uyumlu-cihazlar).
 
 ## Faydalı Ücretsiz Araçlar ve 2026 Rehberleri
 
+- [MyKlinik Bridge Uyumlu Görüntüleme Cihazları Kataloğu](https://myklinik.net/uyumlu-cihazlar)
 - [Hasta Takip Programı Nasıl Seçilir](https://myklinik.net/rehber/hasta-takip-programi-nasil-secilir)
 - [Hasta Takip Programı Karşılaştırması (2026)](https://myklinik.net/rehber/hasta-takip-programi-karsilastirma-2026)
 - [Hasta Takip Programı Fiyatları (2026)](https://myklinik.net/rehber/hasta-takip-programi-fiyatlari-2026)
+- [Diyetisyen Programı Karşılaştırması (2026)](https://myklinik.net/rehber/diyetisyen-programi-karsilastirma-2026)
 - [Excel Hasta Takip Programı Şablonu](https://myklinik.net/rehber/hasta-takip-programi-excel-sablonu)
 - [Anamnez Formu Örneği (PDF)](https://myklinik.net/rehber/anamnez-formu-ornegi)
 - [Klinik Açılış Maliyeti Hesaplama Aracı](https://myklinik.net/rehber/klinik-acilis-maliyeti-hesaplama)
